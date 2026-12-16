@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/countrydetaildrawer.tsx","./src/components/europemap.tsx","./src/components/leaderboardbar.tsx","./src/data/europedata.ts","./src/types/economy.ts","./src/utils/metrics.ts","./src/utils/taxcalculator.ts"],"version":"5.7.3"}
