@@ -23,10 +23,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install
+        working-directory: euroatlas-github
       - run: npm run build
+        working-directory: euroatlas-github
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./euroatlas-github/dist
 
   deploy:
     environment:
